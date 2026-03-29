@@ -1,0 +1,37 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "editor-name"
+    },
+    {
+      "id": 1,
+      "name": "page-header"
+    },
+    {
+      "id": 2,
+      "name": "page-number"
+    },
+    {
+      "id": 3,
+      "name": "section-head"
+    },
+    {
+      "id": 4,
+      "name": "table"
+    },
+    {
+      "id": 5,
+      "name": "text-box"
+    },
+    {
+      "id": 6,
+      "name": "title"
+    }
+  ],
+  "info": {
+    "year": 2026,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}

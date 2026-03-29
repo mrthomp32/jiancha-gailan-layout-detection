@@ -1,0 +1,7 @@
+editor-name
+page-header
+page-number
+section-head
+table
+text-box
+title

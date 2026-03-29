@@ -1,0 +1,30 @@
+# Training images (large)
+yolo_classifier/train/images/
+yolo_classifier/val/images/
+
+# Raw Label Studio exports
+jiancha_example_mar29/
+
+# Generated during fine-tuning (fully reproducible)
+yolo_classifier/remapped_doclaynet/
+
+# Training run outputs
+yolo_classifier/runs/
+
+# Pretrained/base model weights
+yolo_classifier/yolov8n.pt
+
+# Evaluation result images
+pretrained_eval_results/
+
+# Label Studio ML backend event logs
+jiancha_detection/[0-9]*/
+
+# Cache files
+*.cache
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store

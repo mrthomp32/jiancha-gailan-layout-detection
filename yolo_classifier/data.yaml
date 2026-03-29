@@ -1,0 +1,6 @@
+train: /Users/mtb/Dropbox (Personal)/Research/document_pipeline_project/label_studio_top/检察概览example/yolo_classifier/train/images
+val: /Users/mtb/Dropbox (Personal)/Research/document_pipeline_project/label_studio_top/检察概览example/yolo_classifier/val/images
+
+nc: 7
+
+names: ["editor-name", "page-header", "page-number", "section-head", "table", "text-box", "title"]
